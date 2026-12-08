@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2022-05-27 10:27:56
-# Email: lk21@mails.tsinghua.edu.cn
-# LastEditTime: 2022-06-13 12:11:15
-###
+
 from rich import print
 from dataclasses import dataclass
 from pytorch_lightning.utilities import rank_zero_only

@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-21 23:29:31
-# LastEditors: Please set LastEditors
-# LastEditTime: 2022-09-26 11:14:20
-###
+
 
 import os
 import random

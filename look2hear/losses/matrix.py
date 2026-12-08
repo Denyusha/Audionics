@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-09 16:43:09
-# LastEditors: Please set LastEditors
-# LastEditTime: 2021-12-03 17:52:13
-###
+
 
 import torch
 from torch.nn.modules.loss import _Loss

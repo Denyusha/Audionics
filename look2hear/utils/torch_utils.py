@@ -1,9 +1,3 @@
-###
-# Author: Kai Li
-# Date: 2021-06-18 17:29:21
-# LastEditors: Kai Li
-# LastEditTime: 2021-06-21 23:52:52
-###
 
 import torch
 import torch.nn as nn

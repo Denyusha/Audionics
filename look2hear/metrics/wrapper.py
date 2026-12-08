@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-22 12:41:36
-# LastEditors: Please set LastEditors
-# LastEditTime: 2022-06-05 14:48:00
-###
+
 import csv
 import torch
 import numpy as np

@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-20 00:36:46
-# LastEditors: Please set LastEditors
-# LastEditTime: 2022-05-27 10:23:38
-###
+
 import sys
 import argparse
 

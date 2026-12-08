@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-18 16:32:50
-# LastEditors: Kai Li
-# LastEditTime: 2021-06-19 01:02:04
-###
+
 import os
 import warnings
 import torch

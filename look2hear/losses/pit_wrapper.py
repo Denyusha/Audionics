@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-09 09:51:16
-# LastEditors: Please set LastEditors
-# LastEditTime: 2022-02-20 14:56:42
-###
+
 
 from itertools import permutations
 import torch

@@ -1,9 +1,4 @@
-###
-# Author: Kai Li
-# Date: 2021-06-18 16:53:49
-# LastEditors: Please set LastEditors
-# LastEditTime: 2022-06-13 12:11:39
-###
+
 from .stft import STFT
 from .torch_utils import pad_x_to_y, shape_reconstructed, tensors_to_device
 from .parser_utils import (
